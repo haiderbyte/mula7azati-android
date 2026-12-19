@@ -29,6 +29,9 @@ jobs:
       - name: Patch UI (forgot pin)
         run: python3 tools/patch_forgot.py
 
+      - name: Patch UI (money section)
+        run: python3 tools/patch_money.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
