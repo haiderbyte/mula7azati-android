@@ -47,6 +47,9 @@ jobs:
       - name: Patch UI (auto-lock timeout)
         run: python3 tools/patch_locktime.py
 
+      - name: Patch UI (calc history)
+        run: python3 tools/patch_calchist.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
