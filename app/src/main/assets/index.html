@@ -48,6 +48,7 @@
   .ttl{flex:1; min-width:0}
   #today{display:block; font-size:12.5px; color:var(--muted); font-weight:600; letter-spacing:.2px; margin-bottom:2px}
   header h1{font-size:27px; line-height:1.15; margin:0; font-weight:800; letter-spacing:-.6px}
+  .hc{display:flex; gap:2px; align-items:center}
   main{position:relative; z-index:1; padding:var(--s-2) var(--s-4) var(--s-4); max-width:640px; margin:0 auto}
   .panel{display:none}
   .panel.on{display:block; animation:rise var(--t-mid) cubic-bezier(.2,.8,.2,1)}
@@ -156,6 +157,11 @@
   .sheet h3{margin:0 4px 6px; font-size:13px; color:var(--muted); font-weight:700; letter-spacing:.3px}
   .srow{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 4px; border-bottom:1px solid var(--line); font-size:15.5px; font-weight:600}
   .srow .ico{width:40px; height:40px; box-shadow:none; background:var(--bg-2); border:0}
+  .panel#pc.on{display:flex; flex-direction:column; height:calc(100vh - 230px); height:calc(100dvh - 230px); min-height:420px}
+  .panel#pc .dsp{flex:0 0 auto; min-height:96px}
+  .panel#pc .cg{flex:1; grid-auto-rows:1fr}
+  .panel#pc .cg button{min-height:0}
+  .panel#pc .calc-hist{flex:0 0 auto; max-height:56px; overflow:auto}
   @media (prefers-reduced-motion: reduce){
     *{animation:none !important; transition:none !important}
   }
