@@ -25,7 +25,7 @@ public class TaskWidget extends AppWidgetProvider {
     @Override
     public void onUpdate(Context ctx, AppWidgetManager m, int[] ids) {
         SharedPreferences sp = ctx.getSharedPreferences("mula7azati", 0);
-        String txt = sp.getString("widget_text", "📝 افتح ملاحظاتي");
+        String txt = sp.getString("widget_text", "افتح ملاحظاتي");
         push(ctx, m, ids, txt);
     }
 }

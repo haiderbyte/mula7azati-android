@@ -38,6 +38,9 @@ jobs:
       - name: Patch UI (amount colors)
         run: python3 tools/patch_color.py
 
+      - name: Patch UI (unslop pass)
+        run: python3 tools/patch_unslop.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
