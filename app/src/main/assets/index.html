@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ملاحظاتي</title>
 <style>
-:root{--bg:#f6f3ec;--card:#fffdf9;--ink:#23211d;--muted:#8b8377;--line:#e5ded1;--brand:#2f6f4f;--brand-2:#e8f1ec;--on:#fff;--danger:#b0463a;--sh:0 2px 10px rgba(35,33,29,.07)}
-html[data-theme=dark]{--bg:#151614;--card:#20221e;--ink:#eceae2;--muted:#9d9a90;--line:#32352e;--brand:#63c493;--brand-2:rgba(99,196,147,.14);--on:#0e2018;--danger:#e58d82;--sh:0 2px 14px rgba(0,0,0,.45)}
+:root{--bg:#f6f3ec;--card:#fffdf9;--ink:#23211d;--muted:#8b8377;--line:#e5ded1;--brand:#2f6f4f;--brand-2:#e8f1ec;--on:#fff;--danger:#b0463a;--num:#1d5fa8;--sh:0 2px 10px rgba(35,33,29,.07)}
+html[data-theme=dark]{--bg:#151614;--card:#20221e;--ink:#eceae2;--muted:#9d9a90;--line:#32352e;--brand:#63c493;--brand-2:rgba(99,196,147,.14);--on:#0e2018;--danger:#e58d82;--num:#9cc7ff;--sh:0 2px 14px rgba(0,0,0,.45)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,Arial,sans-serif;padding-bottom:calc(84px + env(safe-area-inset-bottom));transition:background .25s,color .25s}
@@ -44,9 +44,10 @@ nav{position:fixed;inset-inline:0;bottom:0;z-index:10;background:var(--card);bor
 nav button{flex:1;background:transparent;border:0;color:var(--muted);font:inherit;font-size:11px;padding:8px 2px;display:flex;flex-direction:column;align-items:center;gap:4px;border-radius:14px;cursor:pointer}
 nav button svg{width:23px;height:23px}
 nav button.on{color:var(--brand);background:var(--brand-2);font-weight:600}
+#pc{direction:ltr}
 .dsp{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;font-size:30px;text-align:left;direction:ltr;min-height:74px;display:flex;align-items:center;justify-content:flex-end;margin-bottom:12px;overflow-x:auto;box-shadow:var(--sh)}
 .cg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.cg button{font:inherit;font-size:20px;padding:16px 0;border-radius:16px;cursor:pointer;background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.cg button{font:inherit;font-size:20px;font-weight:600;padding:16px 0;border-radius:16px;cursor:pointer;background:var(--card);color:var(--num);border:1px solid var(--line)}
 .cg button:active{background:var(--brand-2)}
 .cg button.op{color:var(--brand);font-weight:600}.cg button.eq{background:var(--brand);color:var(--on);border-color:var(--brand)}.cg button.cl{color:var(--danger)}
 .tabs{display:flex;gap:8px;margin-bottom:12px}
