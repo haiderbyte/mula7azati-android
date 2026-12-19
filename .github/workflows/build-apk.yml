@@ -44,6 +44,9 @@ jobs:
       - name: Patch UI (confirm deletes)
         run: python3 tools/patch_confirm.py
 
+      - name: Patch UI (auto-lock timeout)
+        run: python3 tools/patch_locktime.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
