@@ -26,6 +26,9 @@ jobs:
       - name: Restore app icon
         run: base64 -d icon/ic_launcher.b64 > app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
 
+      - name: Patch UI (forgot pin)
+        run: python3 tools/patch_forgot.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
