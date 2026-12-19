@@ -140,7 +140,7 @@ function ic(ds){var s=document.createElementNS('http://www.w3.org/2000/svg','svg
 var tst=document.getElementById('tst'),tstm=document.getElementById('tstm'),tstT;
 function toast(m){tstm.textContent=m;tst.classList.add('show');clearTimeout(tstT);tstT=setTimeout(function(){tst.classList.remove('show')},2200)}
 var dlg=document.getElementById('dlg'),dlgm=document.getElementById('dlgm'),dlgy=document.getElementById('dlgy'),dlgn=document.getElementById('dlgn');
-function ask(msg){return new Promise(function(res){dlgm.textContent=m;dlgm.textContent=msg;dlg.classList.add('show');dlgy.onclick=function(){dlg.classList.remove('show');res(true)};dlgn.onclick=function(){dlg.classList.remove('show');res(false)}})}
+function ask(msg){return new Promise(function(res){dlgm.textContent=msg;dlg.classList.add('show');dlgy.onclick=function(){dlg.classList.remove('show');res(true)};dlgn.onclick=function(){dlg.classList.remove('show');res(false)}})}
 var MIN=['M4 7h16','M9 7V4h6v3','M6 7l1 13h10l1-13'],EDT=['M4 20h4l10-10-4-4L4 16v4z'],CHK=['M4 12l5 5L20 6'],OPN=['M14 4h6v6','M20 4l-9 9','M19 14v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5'];
 var thBtn=document.getElementById('th'),root=document.documentElement;
 var sunC='M12 8.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7z',moonD='M21 13.2A8.5 8.5 0 1 1 10.8 3a6.8 6.8 0 0 0 10.2 10.2z';
