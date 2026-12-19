@@ -32,6 +32,9 @@ jobs:
       - name: Patch UI (money section)
         run: python3 tools/patch_money.py
 
+      - name: Patch UI (accounting style)
+        run: python3 tools/patch_acc.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
