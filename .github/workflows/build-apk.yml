@@ -53,6 +53,9 @@ jobs:
       - name: Patch UI (tap animation)
         run: python3 tools/patch_anim.py
 
+      - name: Patch UI (check animation)
+        run: python3 tools/patch_checkanim.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
