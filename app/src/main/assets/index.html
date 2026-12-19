@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ملاحظاتي</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", Tahoma, Arial, sans-serif; background:#f5f1e8; color:#2b2a26; }
+  header { position: sticky; top:0; background:#f5f1e8; padding:16px 16px 8px; border-bottom:1px solid #e3dccd; }
+  h1 { margin:0 0 10px; font-size:22px; }
+  .search { width:100%; padding:10px 12px; border:1px solid #d6cebd; border-radius:10px; font-size:16px; background:#fffdf9; }
+  textarea, .edit-area { width:100%; padding:12px; border:1px solid #d6cebd; border-radius:10px; font-size:16px; font-family:inherit; background:#fffdf9; min-height:90px; resize:vertical; }
+  .add { padding:16px; }
+  button { font-family:inherit; font-size:15px; border:0; border-radius:10px; padding:10px 16px; cursor:pointer; }
+  .primary { background:#2f6f4f; color:#fff; margin-top:8px; width:100%; }
+  .note { background:#fffdf9; border:1px solid #e3dccd; border-radius:12px; padding:12px 14px; margin:0 16px 12px; }
+  .note p { margin:0 0 8px; white-space:pre-wrap; word-break:break-word; line-height:1.6; }
+  .meta { font-size:12px; color:#8a8374; margin-bottom:8px; }
+  .row { display:flex; gap:8px; }
+  .ghost { background:transparent; border:1px solid #d6cebd; color:#2b2a26; padding:6px 12px; font-size:13px; }
+  .danger { background:transparent; border:1px solid #d9a8a0; color:#b0463a; padding:6px 12px; font-size:13px; }
+  .empty { text-align:center; color:#8a8374; padding:30px 16px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>ملاحظاتي</h1>
+  <input id="search" class="search" type="search" placeholder="ابحث في ملاحظاتك…">
+</header>
+
+<section class="add">
+  <textarea id="new-note" placeholder="اكتب ملاحظة جديدة…"></textarea>
+  <button class="primary" id="add-btn">إضافة</button>
+</section>
+
+<section id="list"></section>
+
+<script>
+(function () {
+  var KEY = 'mula7azati.notes.v1';
+  var notes = [];
+  try { notes = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { notes = []; }
+  if (!Array.isArray(notes)) notes = [];
+
+  var listEl = document.getElementById('list');
+  var searchEl = document.getElementById('search');
+  var newEl = document.getElementById('new-note');
+
+  function save() { localStorage.setItem(KEY, JSON.stringify(notes)); }
+
+  function fmt(iso) {
+    var d = new Date(iso);
+    var pad = function (n) { return n < 10 ? '0' + n : '' + n; };
+    return d.getFullYear() + '/' + pad(d.getMonth() + 1) + '/' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+  }
+
+  function normalize(t) {
+    return (t || '').replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي');
+  }
+
+  function render() {
+    var q = normalize(searchEl.value.trim());
+    var out = notes.slice().sort(function (a, b) { return (b.updated || '').localeCompare(a.updated || ''); });
+    if (q) out = out.filter(function (n) { return normalize(n.body).indexOf(q) !== -1; });
+    listEl.innerHTML = '';
+    if (!out.length) {
+      var e = document.createElement('div');
+      e.className = 'empty';
+      e.textContent = q ? 'ما فيه نتائج' : 'ما فيه ملاحظات بعد — اكتب أول ملاحظة فوق';
+      listEl.appendChild(e);
+      return;
+    }
+    out.forEach(function (n) { listEl.appendChild(noteEl(n)); });
+  }
+
+  function noteEl(n) {
+    var el = document.createElement('div');
+    el.className = 'note';
+    var meta = document.createElement('div');
+    meta.className = 'meta';
+    meta.textContent = fmt(n.updated || n.created);
+    el.appendChild(meta);
+
+    var p = document.createElement('p');
+    p.textContent = n.body;
+    el.appendChild(p);
+
+    var row = document.createElement('div');
+    row.className = 'row';
+
+    var edit = document.createElement('button');
+    edit.className = 'ghost';
+    edit.textContent = 'تعديل';
+    row.appendChild(edit);
+
+    var del = document.createElement('button');
+    del.className = 'danger';
+    del.textContent = 'حذف';
+    row.appendChild(del);
+
+    el.appendChild(row);
+
+    edit.onclick = function () {
+      el.innerHTML = '';
+      var ta = document.createElement('textarea');
+      ta.className = 'edit-area';
+      ta.value = n.body;
+      el.appendChild(ta);
+      var r2 = document.createElement('div');
+      r2.className = 'row';
+      r2.style.marginTop = '8px';
+      var sbtn = document.createElement('button');
+      sbtn.className = 'ghost';
+      sbtn.textContent = 'حفظ';
+      var cbtn = document.createElement('button');
+      cbtn.className = 'ghost';
+      cbtn.textContent = 'إلغاء';
+      r2.appendChild(sbtn);
+      r2.appendChild(cbtn);
+      el.appendChild(r2);
+      sbtn.onclick = function () {
+        var v = ta.value.trim();
+        if (!v) return;
+        n.body = v;
+        n.updated = new Date().toISOString();
+        save();
+        render();
+      };
+      cbtn.onclick = render;
+    };
+
+    del.onclick = function () {
+      if (!confirm('حذف هذه الملاحظة؟')) return;
+      notes = notes.filter(function (x) { return x.id !== n.id; });
+      save();
+      render();
+    };
+
+    return el;
+  }
+
+  document.getElementById('add-btn').onclick = function () {
+    var v = newEl.value.trim();
+    if (!v) return;
+    var now = new Date().toISOString();
+    notes.push({ id: 'n' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), body: v, created: now, updated: now });
+    newEl.value = '';
+    save();
+    render();
+  };
+
+  searchEl.addEventListener('input', render);
+
+  render();
+})();
+</script>
+</body>
+</html>
