@@ -298,7 +298,7 @@
 <script>
 var KEY='mula7azati.v2',D={notes:[],tasks:[],shop:[],ideas:[],calc:[]};
 try{var r=JSON.parse(localStorage.getItem(KEY)||'null');if(r&&typeof r=='object'){D.notes=r.notes||[];D.tasks=r.tasks||[];D.shop=r.shop||[];D.ideas=r.ideas||[];D.calc=r.calc||[]}else{var o=JSON.parse(localStorage.getItem('mula7azati.notes.v1')||'[]');if(Array.isArray(o))D.notes=o}}catch(e){}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}try{syncWidget();syncReminders()}catch(e){}}
 function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
 function now(){return new Date().toISOString()}
 function pad(n){return n<10?'0'+n:''+n}
@@ -543,9 +543,34 @@ try{
   var dnow=new Date();
   document.getElementById('today').textContent=dnow.toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long'});
 }catch(e){}
-rn();rt();rs();ri();showHist();
+rn();rt();rs();ri();showHist();syncWidget();syncReminders();
 var dueN=D.tasks.filter(function(t){return !t.done&&t.due&&t.due<=now().slice(0,10)}).length;
 if(dueN)setTimeout(function(){toast('عندك '+dueN+' مهمة مستحقة أو متأخرة')},700);
+function syncReminders(){
+  try{
+    if(!window.PallyLock||!window.PallyLock.remind)return;
+    D.tasks.forEach(function(t){
+      if(!t.done&&t.due){
+        var ms=new Date(t.due+'T09:00:00').getTime();
+        if(ms>Date.now()){window.PallyLock.remind(t.id,t.body||'مهمة',ms);return}
+      }
+      try{window.PallyLock.cancel(t.id)}catch(e){}
+    });
+  }catch(e){}
+}
+function syncWidget(){
+  try{
+    if(!window.PallyLock||!window.PallyLock.widget)return;
+    var open=D.tasks.filter(function(t){return !t.done});
+    var today=now().slice(0,10);
+    var due=open.filter(function(t){return t.due&&t.due<=today});
+    var txt;
+    if(due.length){txt='\uD83D\uDCCC '+(due[0].body||'مهمة')+(due.length>1?' +'+(due.length-1):'')+' — مستحقة اليوم'}
+    else if(open.length){txt='\u2705 '+open.length+' مهمة مفتوحة \u00b7 '+D.notes.length+' ملاحظة'}
+    else {txt='\uD83D\uDCDD '+D.notes.length+' ملاحظة \u00b7 لا مهام مفتوحة'}
+    window.PallyLock.widget(txt);
+  }catch(e){}
+}
 var SH=document.getElementById('sheet');
 document.getElementById('gear').onclick=function(){SH.classList.add('show')};
 document.getElementById('sheetClose').onclick=function(){SH.classList.remove('show')};
