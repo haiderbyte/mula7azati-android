@@ -107,7 +107,7 @@ reps = [
   ("TT={n:'ملاحظاتي',t:'مهامي',s:'المشتريات',i:'أفكار وروابط',c:'حسابة'},P={n:'pn',t:'pt',s:'ps',i:'pi',c:'pc'}",
    "TT={n:'ملاحظاتي',t:'مهامي',s:'المشتريات',i:'أفكار وروابط',c:'حسابة',m:'المصاريف'},P={n:'pn',t:'pt',s:'ps',i:'pi',c:'pc',m:'pm'}"),
   ("    if(Array.isArray(j.calc))D.calc=j.calc;", "    if(Array.isArray(j.calc))D.calc=j.calc;\n    if(Array.isArray(j.money))D.money=j.money;"),
-  ("/* sheet */", JS + "\n/* sheet */"),
+  ("var imD=document.getElementById('dlgImp');", JS + "\nvar imD=document.getElementById('dlgImp');"),
 ]
 
 for a, b in reps:

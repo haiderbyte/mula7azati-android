@@ -21,7 +21,7 @@ reps = [
   ("else {txt='\\uD83D\\uDCDD '+D.notes.length+' ملاحظة \\u00b7 لا مهام مفتوحة'}",
    "else {txt=D.notes.length+' ملاحظة، ولا مهام مفتوحة'}"),
   ("toast('النسخة غير صالحة')", "toast('النسخة ما انقرأت، تأكد إنك لصقت محتوى ملف النسخة كامل')"),
-  ("/* sheet */", "/* unslopApplied */\n/* sheet */"),
+  ("var imD=document.getElementById('dlgImp');", "/* unslopApplied */\nvar imD=document.getElementById('dlgImp');"),
 ]
 for a, b in reps:
     if a not in s:
