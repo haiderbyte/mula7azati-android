@@ -50,6 +50,9 @@ jobs:
       - name: Patch UI (calc history)
         run: python3 tools/patch_calchist.py
 
+      - name: Patch UI (tap animation)
+        run: python3 tools/patch_anim.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
