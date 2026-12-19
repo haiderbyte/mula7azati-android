@@ -35,6 +35,9 @@ jobs:
       - name: Patch UI (accounting style)
         run: python3 tools/patch_acc.py
 
+      - name: Patch UI (amount colors)
+        run: python3 tools/patch_color.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
