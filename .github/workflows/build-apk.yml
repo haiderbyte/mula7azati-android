@@ -41,6 +41,9 @@ jobs:
       - name: Patch UI (unslop pass)
         run: python3 tools/patch_unslop.py
 
+      - name: Patch UI (confirm deletes)
+        run: python3 tools/patch_confirm.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
