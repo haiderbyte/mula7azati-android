@@ -65,6 +65,9 @@ jobs:
       - name: Patch UI (AI model detection)
         run: python3 tools/patch_ai3.py
 
+      - name: Patch UI (stroke checklist)
+        run: python3 tools/patch_stroke.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
