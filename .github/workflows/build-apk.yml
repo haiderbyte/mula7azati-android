@@ -62,6 +62,9 @@ jobs:
       - name: Patch UI (AI provider — Gemini + Groq)
         run: python3 tools/patch_ai2.py
 
+      - name: Patch UI (AI model detection)
+        run: python3 tools/patch_ai3.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
