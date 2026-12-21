@@ -59,6 +59,7 @@ public class MainActivity extends AppCompatActivity {
         web.setWebChromeClient(new WebChromeClient());
         web.setBackgroundColor(0xFFF6F3EC);
         web.addJavascriptInterface(new Bridge(), "PallyLock");
+        web.addJavascriptInterface(new BioBridge(), "AndroidBio");
 
         setContentView(web);
         if (savedInstance == null) {
@@ -91,38 +92,68 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    private class Bridge {
+    private boolean biometricAvailable() {
+        int r = BiometricManager.from(MainActivity.this)
+                .canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_WEAK);
+        return r == BiometricManager.BIOMETRIC_SUCCESS;
+    }
+
+    private void startBiometricPrompt() {
+        runOnUiThread(new Runnable() {
+            @Override public void run() {
+                if (!biometricAvailable()) {
+                    js("window.__bio&&window.__bio(false)");
+                    return;
+                }
+                BiometricPrompt bp = new BiometricPrompt(MainActivity.this,
+                        ContextCompat.getMainExecutor(MainActivity.this),
+                        new BiometricPrompt.AuthenticationCallback() {
+                            @Override
+                            public void onAuthenticationSucceeded(BiometricPrompt.AuthenticationResult result) {
+                                js("window.__bio&&window.__bio(true)");
+                            }
+
+                            @Override
+                            public void onAuthenticationError(int errorCode, CharSequence errString) {
+                                js("window.__bio&&window.__bio(false)");
+                            }
+                        });
+                BiometricPrompt.PromptInfo info = new BiometricPrompt.PromptInfo.Builder()
+                        .setTitle("فتح ملاحظاتي")
+                        .setSubtitle("افتح ببصمة")
+                        .setNegativeButtonText("استخدام الرقم السري")
+                        .build();
+                bp.authenticate(info);
+            }
+        });
+    }
+
+    private class BioBridge {
         @JavascriptInterface
-        public boolean bioAvailable() {
-            int r = BiometricManager.from(MainActivity.this)
-                    .canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_WEAK);
-            return r == BiometricManager.BIOMETRIC_SUCCESS;
+        public boolean isAvailable() {
+            return biometricAvailable();
+        }
+
+        @JavascriptInterface
+        public boolean available() {
+            return biometricAvailable();
         }
 
         @JavascriptInterface
         public void authenticate() {
-            runOnUiThread(new Runnable() {
-                @Override public void run() {
-                    BiometricPrompt bp = new BiometricPrompt(MainActivity.this,
-                            ContextCompat.getMainExecutor(MainActivity.this),
-                            new BiometricPrompt.AuthenticationCallback() {
-                                @Override
-                                public void onAuthenticationSucceeded(BiometricPrompt.AuthenticationResult result) {
-                                    js("window.__bio&&window.__bio(true)");
-                                }
+            startBiometricPrompt();
+        }
+    }
 
-                                @Override
-                                public void onAuthenticationError(int errorCode, CharSequence errString) {
-                                    js("window.__bio&&window.__bio(false)");
-                                }
-                            });
-                    BiometricPrompt.PromptInfo info = new BiometricPrompt.PromptInfo.Builder()
-                            .setTitle("فتح ملاحظاتي")
-                            .setNegativeButtonText("استخدام الرقم السري")
-                            .build();
-                    bp.authenticate(info);
-                }
-            });
+    private class Bridge {
+        @JavascriptInterface
+        public boolean bioAvailable() {
+            return biometricAvailable();
+        }
+
+        @JavascriptInterface
+        public void authenticate() {
+            startBiometricPrompt();
         }
 
         @JavascriptInterface

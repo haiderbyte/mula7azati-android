@@ -68,6 +68,9 @@ jobs:
       - name: Patch UI (stroke checklist)
         run: python3 tools/patch_stroke.py
 
+      - name: Patch UI (AI actions + clean replies + biometric unlock)
+        run: python3 tools/patch_ai4.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
