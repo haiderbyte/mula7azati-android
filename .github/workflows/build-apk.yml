@@ -59,7 +59,7 @@ jobs:
       - name: Patch UI (AI assistant)
         run: python3 tools/patch_ai.py
 
-      - name: Patch UI (AI provider: Gemini + Groq)
+      - name: Patch UI (AI provider — Gemini + Groq)
         run: python3 tools/patch_ai2.py
 
       - name: Build debug APK
