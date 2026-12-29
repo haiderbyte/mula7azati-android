@@ -77,6 +77,9 @@ jobs:
       - name: Patch UI (running balance per operation)
         run: python3 tools/patch_v21.py
 
+      - name: Patch UI (Lucide icons)
+        run: python3 tools/patch_v22.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
