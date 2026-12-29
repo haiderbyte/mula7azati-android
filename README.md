@@ -1,43 +1,77 @@
 # ملاحظاتي
 
-تطبيق ملاحظات شخصي بالعربية لأندرويد: خفيف، سريع، ي-6�b�b�f�b�b�b�f#f�b�fb�b�fb�b0�f#ff�b�f+b�fb�b�f�fb�ff#b�b��b�ff$�b�f#b�ff�ffb܃�P�b�b�f#f�b�b�b�b�b0�b�b�f#f�b�b�fb�fb�b�b0�f#b�b�f#f�b�b�b�fGb七f#ff+f�fb�b�b�b��b�fb�b��b�b�b�fb�b�f(�b�b�b�f+b�b�f(�b�ffb�b�b�f�b�fb�b�bԀ�������b�f �ɽĤ�((���ff+b�b|+b�b�fb��b�b�b�f+fb�b��b�fffb�b�b�b�b��b�fb��b�fb�ff+b�f+b�b0�b�f �fff+b�fb��b�b�fb�fb�b�b0�b�f �b�b�b�b�f�b�b�b�b�b��f#b�b�b�b�b���
-�ffb�b�b�b�b�f+
-�f+b�fb�b�fff(�b�b�b�b�b�f�ff�f+f#f�ff(�ffb�f�f#b�b�b�b0�b�f#b�b�fb��b�b�b�f+b��fb�b�b�b���IQ0��f#f#b�b�ff+ff(�((���b�f+bЃf+b�f#f+b|(����ffb�b�b�b�b����b�b�b�fb��f#b�b�b�f+f�f#b�b�fb0�b�b�b��b�b�b�f(��f+b�b�b�ff�b�fb�b�ff+f�f#b�fffb�b�b��b0�b�b�ff+fb�b���b�b�fb0�b�ffb0�b�b�b�f+b0�b�ffb�bĤ�f#b�b�b�f+b��ffb�ff�(����ffb�f���b�b�b�f+b��b�b�b�b�fb�f�b�b�b�f+b�b�f+b0�b�b�ff+b���b�fffb�f#b�b��b�fffb�b�b��b�fff�b0�b�ff+f+bȃb�ffb�b�b�b�b�b0�f#b�fb�f+f�b�b�b�b��b�ffb�b�b�f��fff�fffb��b�fb�b�bĀ�b�b�f#f�f+f#ff(�b�b�b�f#b�f(�b�fb�f(��f+b�fbăff#b�f�b�b�f+băff(�b�ffb�b0�f#b�fb�băb�b�b�fGf�fb�fb��f#b�b�b�f+b�fb��f#b�fb�b�b�fb���b�fb��b�b�ff+f�fffb��b�b�b�f�b�fb�fb��b�fb�b��ffb�fb��f#f+fb�b��b�b܃b�b�b��b�ffbԃff�b�ff+ff+f�b�ff$�b�ff+b�b�băb�b�b�fb��b�ff+fb�b0�f#b�b�ff�b�fffb�f�b�fff(�f+b�f+ffb��fb�b�b�b��b�fb�fb�b��(����fb�b�b�f+b�b����fb�b�fb��b�b�f+b�b��fb�b�b�fGb�b��ffb�b�ff(�(����b�ffb�băf#b�f#b�b�bܨ��b�fb��ffb�b��fb�b�b�b�b܃f#fb�b�f�b�b�b�b�b��(����b�b�b�b�b����fb�ffb��b�fb�b�b�b��fb�b�b�f�b�b�băb�fb�fff+b�b�b0�f#b�b�b�b�f�b�b�f+b��ffb�b�fb�f�(����fb�b�b�f+f���b�b�b�f+f�
-�b�ff+f
-�f#
-�ff
-�fb�f#b�fb0�f#fb�ff#b�b�fb�fbăf#b�fb�b�ff(�(����b�fb��b�fffffb�b����b�f(�b�b�f�fffb�b�b�b��b�f �fffb��b�f �fb�b�b�f+b�b��b�f �ffb�b��b�f �b�fff+b��fb�b�b�f+f�f+b�f#b��ffb�fb��b�b�f�fb��f+b�f+b�b0�f#b�fb�băb�b�b�fGb�f�b�f �b�b�b�ff�ffb�b�f+f/b�b0�f#b�fb�b�f�b�fb�fb�b�băb�ffb�b�f+f/b��b�b�b�����f+f#ff/b��(����fb�b�b�b��b�fb�fb�b���b�b�b�f+b�b�f(����b�ffb�b�b��������b�f �ɽăb�fb�b�bԃb�f��P�b�b�b�f�b�f�ffb�b�b�b�b�f�f#fb�b�b�f+ffb0�fb�fGbԃffb�b�b�b��b�f �b�b�b�b�b�b��fffb��ffb�fb0�b�fb�b��ffb�b�b�b��ff�b�fb�b0�f#b�fb�b�b��ffb�f�f#b�b�ff+b�b�b��ff�fbԸ�f+fb�băfb�ff�f+b�ffGbȃb�b�b�fb��b�f �b�b�b�f+f�b�f �b�b�f�fffb�b�b�f+f�f#b�fffb�f�f#b�fffb�b�b�b�b��f#b�fb�ffb�b�b0�f#fb��f+fffGb�fb��b�fb��b�b�b��fb��b�b�ffGb��ff�b�b�b�fb��b�b�fbăb�b�b��b�b�f��b�fffb�b�f+b��fb�ff#b�b��b�ff$�b�fb�b�f�ffbܸ(����fff�b�fb�b�b�f+f���b�ff�b�b�f(���b�b�fb���b�b�b�b��b�ffff�b�b�b�b؃
-�b�fb�b��b�b�b�fb�
-�b�ffb�b�f+f/b��f#b�b�fb��b�fb�b�fb��b�f#f�fb��b�fb�b��b�fb�b�b�f+fb0�f#b�fb�ff�b�fb�b�f(�f+b�ff$�b�b�f+f�b�b�b�f+b�b�f(�(����b�ff#b�b�b�fff+ff(���(����fb�b�b��b�b�b�f+b�b�f+b����b�b�b�f+băf#b�b�b�f+b�b�b��b�b�f+b�b��)M=8�(����fb�b�b�fb����b�fffb�b�b�b�b0�f#b�b�f#f+ffb��b�ff$�fffb��((���b�b�fb��b�b�ff+f�b�fffb�f��M�ɽ����������Ф(��b�fb��b�fb�b�b܃b�ff$�fffb��b�b�b�f#f�fffb�b�b��b�b�b�f�b�fb�fb��b�fb�b��ffb�fb��b�b�b�fb��MY�b�ff+fb������ɽ�����͡���͕р�b0�f#f+fb�b��b�b܃b�fb�b�b��b�ff$�fbԃb�ffffb��ff�b�ff+ff+f�b�ff$�b�ff+b�b�băfb�f�b�ff#b�b�fb��b�b�b�f+b��IQ0�(��b�fb�b�fb��b�b�b�b�f�f?b�b�f�b�ffb�b�fb��fb�f�fb��b�fb�ff�b�ffffb��b�f �b�b�b�ff(�ff�b�b�ff+b��
-�b�fffb�f#b�b�
-�b0�f#b�b�b�b�f�fb�ff�b�ff$�b�fffb�f�b�ffb�b�fb��ff�fb�b�b�b��b�fb�fb�b���
-�b�b�f�b�fffb�f�b�ffb�b�b�b�
-줸(��ML�)L�b�ff+f�b�b�f#f�ffb�b�b�b�b0�f#f+b�b�b�f�b�b�b�b�b��
-�b�fff+f�b�fb�b�fb�
-�ff(�b�ffb�b�f����ɕ���̵ɕ�Ս�����ѥ����b0�f#fb��f+b�f+fGbăb�ff�b�fb�b�b�f+f�b�f �b�fb�b�f�b�fffb̸(��b�fffb�b��fb�b�f#b�b�b��ff�fb�b�f�M�ɽ����������Ѓff(�fb�b�b؁U$�5�����̀�b�b�b�b��5%P�聝�ѡՈ������Յ�������դ��������((���fb�b�b�b��b�fb�fb�b�(��ff�b�fb�b�b�b�b�b�b���@�
-�fb�b�b�b��b�fb�fb�b�
-샊@�b�b�b�băb�ffb�f#fGb���������b�f �ɽĤ�f#b�fb�f�ffb�b�b�f�(����ffb�b�b��������b�b�f+b�f�ff�������$�M�Ց��������Ց�������������������䤸(����ffb�b�b��ɽăb�b�f+b�f�ff����ͽ����ɽĹ�������̸(��ff�fb�f#fGb��ff�b�b�fb��ffb�b�b��f#ff#b�f+f�b�b�b�b��ff+fb0�f#b�fffb�b�b��f+fb�fb��ff(�b�b�fb�b��b�fb�b�b�f+f�b�ff$�b�fb�b�f�ffbܸ(��b�fb�fb�b�b��b�b�f#b��ff�b�f#b�ff�fb�b�b�b�b��b�ff$�b�ffb�f#fGb��b�fff(�b�b�b�b�b�f�b�b�f#f�b�f(�b�f+b�fbăf#b�f+bܸ(����fb�f�b�fffb�b�b��b�ffb�b�f+f/b����b�f#f�fb��b�b�b�f�b�fffb�b�b��b�f �b�b�fb�fb0�b�fb�b�b�f+f�f+b�b�f�b�ffb�f#fGb��f#f+b�f+b��b�fffb�b�b��b�ffb�b�b�b��fb�b�b�b�f�f#f+b�b�b�fb��ff(�fb�b�fb��b�fff#b�f+f�(����������ff��P���ŉ�ф������̀��b�b�b�f#f+b�b���൝����������値�f#f+b�ff(�ffb�b�b��b�ffb�b�b�b�b��ffb܃�P�b�fff(�b�b�b�f������Ʌѕ��ѕ�р�f#b�b�f#f���̃b�f �����������b�f �ѡ��������������P�f#f+b�b�b�băfff#b�b����͠�fb�b�fbăb�b�b��b�fff#b�f+f�b�ffb�fb�b��ff �ff#b�f#b��(����ɽ��ff��P����������Ľ�����̀��b�b�b�f#f+b�b����ѡ�ɥ�ѥ���	��ɕɀ��f#f+b�ff(�ffb�b�b��b�ffb�b�b�b�b��ffb܃�P�b�b�f#f�ݡ����ȃb�f ���̃b�f ��Յɐ�b�f ��������P�f#f+b�b�b�bāAP�=ML�����b�f�f#f?b�b�b0�f#b�fb��b�fb�b��fff#b�b��1����b0�f#b�fb��b�f#f�fff#b�b��(��ff �b�fff#b�f+f�b�ffb�ff#b��fb��b�b�b��ff#b�f#b��ff(�b�ffb�b�fb�b0�b�fb�b�b�f+f�f+fb�ff�b�ffb�b�f+f/b��ffb�b�f+f�b�fffb�b�b��f#f+ff#f�ff�b�ff�ff(�b�b�băb�fb�b�fb��b�b�b��b�ffb�b�fb��(��b�b�băb�fb�b�fb��f+ff#f�
-�f+b�b�b�fGf�b�ff$�b�fffb�b�b���
-�b�f�
-�f#b�b�b��8�fff#b�b�
-�b�f �b�fb�b�b��ffb�b�b��b�f+băb�b�f+b����fb��f+f#b�b��b�b�b�b�f���b�fb�b�fb��fb�b�f#fb��(��b�b�b��fb��b�b�f(�b�ffb�b�fb��b�fb�băb�b�b�fGf�b�fff#b�f+f�b�ffb�fb0�f#b�fb�b�b�f+b�băf+fb�fb��ff(�����������b�f ���ɽŵ������(��ff �fb��b�b�b�b�b��fb�f#fGb�f/b��b�b�b��f#fb�f�b�fb�f�ffb�b�b��f#b�b�b��fb�ff#b�b0�f+b�b�b�b�f�b�fb�b�b�f+f�b�b�b�b��b�fffb�b�b��b�ffb�b�f+f/b��(��b�ffb�b�b�b��fb��f+b�b�b�f�b�fb��ffb��b�b�b�b�b�ff�b�fb�bl�b�b�ff(�b�fb�b�b�f+f�f+b�b�b�f�b�b�f#f�b�fb�b�fb���fb�f�b�fffb�b�b��f+b�b�b�b��b�fb�b�fb��f#fb��b�b�b�b�f�b�fffb�b�b��ffbܸ((����b�b�b�b�b�b�b��b�ffb�b�b�b��f#b�b�ff+b�fb�(��b�fb�b�b�f+f�f+b�b�f�ffff#b�f+f�fb�b�b܃b�f+b�fb�b�f��b�ffb�b�b�f+f�f#b�fffb�f�f#b�fffb�b�b�b�b��f#b�fb�ffb�bĤ�f#ff#b�b�b��b�fb�f+b�b�b0�f#f+b�fb��fff�ff �b�fb�fb��b�b�b�fb��b�f �b�b�b�f+f�b�f �b�b�f�f+b�b�fGb�b�ff#f�)M=8�b�b�b�băb�b�f��fb�f��쉅�ѥ���艅��}�����͔������չЈ�������������b�ff+f�����є��b�b�f+b��b�b�f+b������є�����ش�ȴ�ĉ����(��b�fb�b�b�b�b�b�b��b�ffb�b�f#fb�聁���}�����͕��f!�����ѕ}�����͕��f!�����ѕ}�����͕��f!����}хͭ��f!�����ѕ}хͭ��f!�����ѕ}хͭ��f!����}��ѕ��f!�����ѕ}��ѕ��f!�����ѕ}��ѕ��f!����}������f!�����ѕ}������f!�����ѕ}�������b�fb�b�b�f+f�f#b�fb�b�f�f+b�b�b�ff#f�b�f���э����fb�f�b�b�b��ff�b�ff#b�f�b�f �b�ffb�fb���b�f ������က�b�fb�b�b�f+b��f+b�b�b��ff�Ĥ�(��b�b�b��b�fb�b��f+b�fbăfbԃfb�f+f�b�b�f#f�b�ff#bȃfb�b�fb�b�f#f��b�f?b�b�f������f!����f#b�fb�fb�fb�b��b�fb�fff+b��f#b�b�b�f#f������fffb�bܤ�b�f�b�b�b�fb��b�b�ff+b��b�ff#f�f#bЃb�b�b��f+b�f+bĀ�fb�f�
-�b�f+f?b�b�f�fb�b�f#f�������P�b�ff+f��P�b�b�f+b��b�b�f+b�
-줃fb�b�bă
-�b�b�f
-�
-�b�b�fGf
-�
-�b�b�b�f
-�f#b�bă
-�b�fb�b�b�
-�(��fb��f+ffb�b��f#fb��f+b�b�f+fGbăb�f(�b�f(�b�fb��b�b�b��fb��b�b�b�b܃b�băb�fb�b�ff+b�bl�ff �b�b�b�b��
-�b�fb�b�b�
-�fb��f+b�b�f+fGbăb�f(��f#b�b��b�fff#b�f+f�b�ffb�b�b�f(�fb��f+ff#f�
-�b�f
-�fb�f�b�fb�fff+b��fb�fGb��fb��b�fb�fb�b�b0�f#b�b�b��b�fb�b�ff+b��b�b�b�fb��ff(�ffb̃b�f+b�fb�b��b�fb�b�b�f+f�f#b�b�fbă
-�b�f
-�(��ff �b�fb�fb�băb�ffb�ff#b��ffb�b�b�f+f�b�f �b�fb�b�f�ff �ff#b�f#b�b0�b�b�fbăb�b�b�fb��b�f#b�b��b�ff�b�b�f#f�b�băb�fff+b��((����b�fffb�f�b�ffb�fb�b�b��f#b�fb��b�fffffb�b�(��b�fb��b�b�b�fb��fffb��b�b�b�b�băb�fb�fb�b�b��b�b�f#fb0�f+f#ff+b0�b�b�b�f#b�f+b0�b�fb�f(��f#b�fb�băb�b�f+fGb�f�fb�b�ff/b��ff�b�băb�fb�b�b�f+f�ff(�b�f�b�ffffb���fb�b�ffbԃf#b�b�b�f+b��b�fb�b�b�b�fb�f��(��b�f#f�fb��b�b�ffGf�b�ff$�fffb��fb�fb�b�b��fffb�b�b�b0�f+b�f+f�b�fb�b�b�f+f�b�ffb�b�f+f/b��b�fb�b�b�b�fb�f�b�fff(�b�b�b�f�b�ffb̃b�fb�fb�b�băf#b�ffbԀ�f+f#ff(���b0�b�b�b�f#b�f(���b0�b�fb�f(�b�fbăfb�b�b�b܃b�b�băb�fb�fbħb0�f#f+b�ff$�b�fb�b�b�b�fb�f�b�fffb�bȃff(�b�fb�b�f�fffb�bȸ�f#fb��f+f+fb�băb�fb�f#ff+b��ff �b�b�fGb�b��b�ffffb��f#b�ffGfb�fb��fb�b��b�b�ff+b��(��b�fb��b�fffffb�b��ff(�b�fb�b�b�b�b�b�b��b�b�b�b؃b�fb�fb�b�băb�ffb�b�f#fb��fb�b�bă
-�b�b�b�b�b�b�b�
-�f#b�bă
-�b�b�f�ffb�b�f+
-쀣b�b�b�ff+b��b0�f#b�fb�b�fGb�b��f+b�fbăff(�b�fb�b�b�b�b�b�b���b�fb�fb�b�băb�fb�fb�f�ff����f+f#ff/b��b�fb�b�f�b�ffb�b�f+f/b��b�fb��fb�b��b�fb�b�b�f+fb0�f#b�fb�fb��fb�ff#b�b��b�b�b�f�ffb̃b�f+b�fb�b��������MѽɅ����f#b�f?b�b�b�b�fb�b�ffb�b�b��b�fb�b�b�f+b�b�f+b��(��b�fb�b�ff+b��fb�f�b�fb�b�f�ff(�ff�b�fb�fb�b�f�b�ff(�ffb��ff �((���b�fb�b�b�f+b�+b�ffff�b�fb�b�fbȀ�A,��f+f?b�ff$�b�ffb�b�f+f/b��b�b�bā��!Ո��ѥ��̃b�fb��ff�b�b�b�f+b��fffb�b䁁�����b0�f#b�fb�băb�fb�fGf�b�b�b�b��fb�b�b��ff�b�b�f#f+b�����ѥ��̨���b�b�băb�b�b�f+f�fb�b�b���@��ѥ����̤�(+b�fb�fb�b��b�ff+b�f#f(�)�����͠)��͔�Ѐ�������ѽɔ��ձ�݅�Ѥ���Ѐ�������ձ�݅�Ѥ����)��͔�Ѐ����������}��չ���ȹ��Ѐ�������Ɍ������ɕ̽���������ᡑ�����}��չ���ȹ���)��ȁ�����ѽ��̽��э�|����쁑����ѡ��̀����쁑���)�Ʌ������͕������՜)���((���ff+f�f+b�b�b�fb|(��f#b�b�fb��ffb�f#b�b��b�f �!Q50�ML�)�مM�ɥ�Ѓb�b�b�f�]��Y���b0�f#b�f?b�fb��b�fb�f+b�fb�b��ff(�������MѽɅ����b�ff$�b�fb�fb�bȸ(��b�ff#b�b�fb��b�fb�b�ff+b����5����ѥ٥�乩�م���ff+fb��b�b�băb�b�f+băffb�b�fb����A����1�����f!���ɽ��	����b�b�bā�	�����ɥ�Aɽ��р�ff�����ɽ��้�����ɥ����f#b�ffb�b�b�fb��f#b�fb�b�ff+b�b�b��(��b�fb�f#ff+b�b�ffb�b�b��b�b�b�b��b�b�f$�b�fb�f�b�fb�b�b�f+b�b�b��ff#f�b�ffb�f+fb��b�b�f#f�b�b�f�(��ff�ff+b�b��b�f?b�b�f�b�b�fb�b�b��b�b�ff+b�ff(��ѽ��̽���fb�f����э�}����倃f!���э�}��ȹ�倃f!���э�}��̹�倃f!���э�}��й�倃f!���э�}��ɽ����倃f!���э�}�����値�f+b�b�fGff�b�ffݽɭ���܃fb�f�b�fb�fb�b��((���b�fb�b�f#b�f+b�+fb��ff+f�b�f+b�fbăb�b�b�b�ffb�b�b�f+f�f#fb��b�b�b�fGb七b�fb�b�b�f+f�f+b�fb��b�fb�b�f+b��b�fb�b�fb�b0�f#b�fb�b�f+b��b�fb�fb�b�fb��b�b�b�f�fb�b�b�b��b�fb�fb�b��ffbܸ�ff�fb��b�fb�b�f�f+b�ff$�b�ff$�b�fb�b�fb0�f#fb��f+fb�ff�b�fb��b�b�b��b�b�fGb�b��fb�b�b��b�b�b�f+b�b�f+b��b�ffb�fb0�b�f �ffb��b�b�b�b�b�f�fb�b�b�b��b�fb�fb�b��fb�fb�ff�b�f+b�fb�b��b�fb�fb��fb�b�b�b�b��b�ff$�b�ffb�f#fGb��b�fff(�b�b�b�b�b�f��������������b�f �ɽĤ�b�ffb�b�b�f�((���b�fb�b�b�f+b�)5%P��P�b�fb�băb�b�b�b�b�ff�f#b�b�b�fGff�f#b�f#b�fGb�f�
+تطبيق ملاحظات شخصي بالعربية لأندرويد: خفيف، سريع، يشتغل بدون إنترنت، وكل بياناتك محفوظة على جوالك فقط — بدون حساب، بدون إعلانات، وبدون تتبّع. وفيه مساعد ذكاء اصطناعي اختياري بمفتاحك الخاص (Gemini أو Groq).
+
+## ليش؟
+أغلب تطبيقات الملاحظات إما إنجليزية، أو مليانة إعلانات، أو تربطك بحساب وسحابة. «ملاحظاتي» يجمع اللي تحتاجه كل يوم في مكان واحد، بواجهة عربية مرتبة (RTL) ووضع ليلي.
+
+## إيش يسوي؟
+- **ملاحظات**: إضافة وتعديل وحذف، بحث عربي (يتجاهل التشكيل والهمزات)، تصنيفات (عام، عمل، شخصي، أفكار) وتثبيت للأهم.
+- **مهام**: تاريخ استحقاق اختياري، تصفية (المفتوحة/المنجزة/الكل)، تمييز المتأخرة، وتنبيه بعدد المستحق. لكل مهمة تكرار (بدون/يومي/أسبوعي/شهري) يظهر كوسم صغير في صفها، وتقدر تعدّل نصها وتاريخها وتكرارها. عند تعليم مهمة ترسم علامة الصح نفسها ويمتد خط شطب النص من اليمين إلى اليسار بحركة خفيفة، وتشمل المهام اللي يضيفها مساعد الذكاء.
+- **مشتريات**: قائمة بسيطة مع عدّاد للباقي.
+- **أفكار وروابط**: حفظ فكرة مع رابط وفتحه بضغطة.
+- **حسابة**: كاملة الشاشة مع سجل آخر العمليات، واتجاه صحيح للأرقام.
+- **مصاريف**: تسجيل «عليه» و«له» مع وصف، ومجموع الشهر والصافي.
+- **سلة المهملات**: أي حذف لملاحظة أو مهمة أو مشتريات أو فكرة أو عملية مصاريف يروح للسلة بدل ما يضيع، وتقدر ترجّعه أو تحذفه نهائيًا، وتنحذف العناصر تلقائيًا بعد 30 يومًا.
+- **مساعد الذكاء (اختياري)**: بمفتاح Gemini أو Groq الخاص بك — اسأل عن ملاحظاتك ومصاريفك، لخّص ملاحظة أو استخرج منها مهام، اكتب ملاحظة من طلب، واقترح مهام وتذكيرات من نص. يقدر كذلك يجهّز إضافة أو تعديل أو حذف للمصاريف والمهام والملاحظات والأفكار، وما ينفّذها إلا بعد ما تأكّد من بطاقة تظهر تحت رده. المفاتيح محفوظة على جهازك فقط.
+- **قفل التطبيق**: رقم سري + بصمة. شاشة القفل تعرض «افتح ببصمة» تلقائيًا وتطلب البصمة أول ما تفتح التطبيق، والرقم السري يبقى بديل احتياطي.
+- **الوضع الليلي**.
+- **نسخة احتياطية**: تصدير واستيراد بصيغة JSON.
+- **مشاركة** الملاحظة، وتحويلها إلى مهمة.
+
+## حركة تعليم المهام (Stroke Checklist)
+- عند الضغط على مهمة تتحول لمنجزة: ترسم علامة الصح نفسها بحركة SVG خفيفة (`stroke-dashoffset`)، ويمتد خط الشطب على نص المهمة من اليمين إلى اليسار لأن الواجهة عربية RTL.
+- الحركة تشتغل داخل القائمة قبل ما تنتقل المهمة أو تختفي من تصفية «المفتوحة»، وتشتغل كذلك على المهام المضافة من مساعد الذكاء («أضف المهام المحددة»).
+- CSS/JS خفيف بدون مكتبات، ويحترم إعداد «تقليل الحركة» في النظام (`prefers-reduced-motion`)، وما يغيّر شكل التطبيق أو أهداف اللمس.
+- الفكرة مستوحاة من مثال Stroke Checklist في معرض UI Moments (رخصة MIT): github.com/guanmo-ai/ui-moments
+
+## مساعد الذكاء
+- من الإعدادات ← «مساعد الذكاء» ← اختر المزوّد (Gemini أو Groq) والصق مفتاحه:
+  - مفتاح Gemini تجيبه من Google AI Studio (aistudio.google.com/apikey).
+  - مفتاح Groq تجيبه من console.groq.com/keys.
+- كل مزوّد له خانة مفتاح وموديل خاصة فيه، والمفتاح ينحفظ في ذاكرة التطبيق على جهازك فقط.
+- الطلبات تروح من جوالك مباشرة إلى المزوّد اللي اخترته بدون أي سيرفر وسيط.
+- **كشف النماذج تلقائيًا**: أول ما تدخل المفتاح أو تحفظه، التطبيق يسأل المزوّد ويجيب النماذج المتاحة لحسابك ويعرضها في قائمة الموديل:
+  - Gemini: من `GET /v1beta/models` (بترويسة `x-goog-api-key`) ويبقي نماذج المحادثة فقط — اللي تدعم `generateContent` وبدون tts أو embedding أو thinking-image — ويختار نموذج Flash مستقر إذا الموديل المحفوظ مو موجود.
+  - Groq: من `GET /openai/v1/models` (بترويسة `Authorization: Bearer`) ويبقي نماذج المحادثة فقط — بدون whisper أو tts أو guard أو embed — ويختار GPT-OSS 120B إن وُجد، وإلا أقرب نموذج Llama، وإلا أول نموذج.
+- لو الموديل المحفوظ ما عاد موجود في القائمة، التطبيق ينتقل تلقائيًا للبديل المناسب ويقول لك ذلك في سطر الحالة تحت القائمة.
+- سطر الحالة يقول «يتعرّف على النماذج…» ثم «وجدت N نموذج» أو الخطأ: مفتاح غير صحيح / لا يوجد اتصال / الخدمة مشغولة.
+- بعد ما تجي القائمة تقدر تبدّل الموديل بنفسك، والاختيار ينحفظ في `aimodel` أو `groqmodel`.
+- لو ما اخترت مزوّدًا بعد وكان عندك مفتاح واحد محفوظ، يستخدم التطبيق صاحب المفتاح تلقائيًا.
+- المساعد ما يشتغل إلا لما تستخدمه أنت؛ باقي التطبيق يشتغل بدون إنترنت. كشف النماذج يحتاج إنترنت وقت إدخال المفتاح فقط.
+
+### إجراءات المساعد وتأكيدها
+- التطبيق يرسل للموديل مخطط بياناته (المصاريف والمهام والملاحظات والأفكار) وقواعد الصيغة، ويطلب منه لو الطلب إضافة أو تعديل أو حذف يرجّع بلوك JSON بآخر رده (مثل `{"action":"add_expense","amount":4000,"type":"عليه","note":"رصيد جديد","date":"2026-12-21"}`).
+- الإجراءات المدعومة: `add_expense` و`update_expense` و`delete_expense` و`add_task` و`update_task` و`delete_task` و`add_note` و`update_note` و`delete_note` و`add_idea` و`update_idea` و`delete_idea`. التعديل والحذف يشتغلون بـ`match` (مثل جزء من الوصف أو المبلغ) أو `index` (الترتيب يبدأ من 1).
+- بعد الرد يظهر نص نظيف بدون رموز ماركداون (تُحذف `**` و`*` والعلامات الخلفية وتتحول `- ` لنقاط) ثم بطاقة تأكيد تقول وش راح يصير (مثل «سيُضاف: مصروف 4000 — عليه — رصيد جديد») مع زر «أضف»/«عدّل»/«احذف» وزر «إلغاء».
+- ما ينكتب ولا يتغيّر أي شي إلا بعد ما تضغط زر التأكيد؛ لو ضغطت «إلغاء» ما يتغيّر شي. ورد الموديل المبدئي ما يقول «تم» لأن العملية لسّا ما انحفظت، وبعد التأكيد تتحفظ في نفس بيانات التطبيق وتظهر «تم».
+- لو العنصر المطلوب للتعديل أو الحذف مو موجود، تظهر بطاقة توضح ذلك بدون زر تنفيذ.
+
+### المهام المتكررة وسلة المهملات
+- عند إضافة مهمة تختار التكرار: بدون، يومي، أسبوعي، شهري. وتقدر تغيّره لاحقًا من زر التعديل في صف المهمة (مع النص وتاريخ الاستحقاق).
+- أول ما تعلّم على مهمة متكررة كمنجزة، يضيف التطبيق تلقائيًا الاستحقاق اللي بعده بنفس التكرار والنص (يومي +1، أسبوعي +7، شهري شهر مع ضبط آخر الشهر)، ويبقى الاستحقاق المنجز في السجل كمنجز. وما يتكرر التوليد لو رجّعت المهمة وعلّمتها مرة ثانية.
+- سلة المهملات في الإعدادات تعرض العناصر المحذوفة مع زر «استرجاع» وزر «حذف نهائي» (بتأكيد)، والعدّاد يظهر في الإعدادات. العناصر الأقدم من 30 يومًا تنحذف تلقائيًا عند فتح التطبيق، والسلة محفوظة داخل نفس بيانات `localStorage` وتُرتجع مع النسخة الاحتياطية.
+- التأكيد قبل الحذف في كل الأقسام بقي كما هو.
+
+## التثبيت
+الملف الجاهز (APK) يُبنى تلقائيًا عبر GitHub Actions عند كل تحديث للفرع `main`، وتقدر تنزّل أحدث نسخة من تبويب **Actions** (آخر تشغيل ناجح ← Artifacts).
+
+البناء اليدوي:
+```bash
+base64 -d keystore/mula7azati.b64 > app/mula7azati.p12
+base64 -d icon/ic_launcher.b64 > app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+for f in tools/patch_*.py; do python3 "$f"; done
+gradle assembleDebug
+```
+
+## كيف يشتغل؟
+- واجهة مكتوبة بـ HTML/CSS/JavaScript داخل WebView، وتُحفظ البيانات في `localStorage` على الجهاز.
+- الواجهة الأصلية (`MainActivity.java`) فيها جسر صغير للبصمة (`PallyLock` و`AndroidBio` عبر `BiometricPrompt` من `androidx.biometric`) والمشاركة والتذكيرات.
+- التوقيع بمفتاح ثابت حتى تنزل التحديثات فوق القديمة بدون حذف.
+- كل ميزة تُضاف بسكربت ترقيع في `tools/` (مثل `patch_ai.py` و`patch_ai2.py` و`patch_ai3.py` و`patch_ai4.py` و`patch_stroke.py` و`patch_v20.py`) يطبّقه الـworkflow قبل البناء.
+
+## الخصوصية
+ما فيه سيرفر تابع للتطبيق ولا تتبّع. التطبيق يطلب صلاحية البصمة، وصلاحية الإنترنت عشان مساعد الذكاء فقط. كل ما تكتبه يبقى على جهازك، وما ينتقل إلا إذا صدّرت نسخة احتياطية بنفسك، أو لما تستخدم مساعد الذكاء فتنتقل بيانات الطلب مباشرة إلى المزوّد اللي تختاره (Google Gemini أو Groq) بمفتاحك.
+
+## الترخيص
+MIT — تقدر تستخدمه وتعدّله وتوزّعه.
