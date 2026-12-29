@@ -80,6 +80,9 @@ jobs:
       - name: Patch UI (Lucide icons)
         run: python3 tools/patch_v22.py
 
+      - name: Patch UI (bottom nav + action icons polish)
+        run: python3 tools/patch_v23.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
