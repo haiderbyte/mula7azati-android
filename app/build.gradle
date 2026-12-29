@@ -10,8 +10,8 @@ android {
         applicationId "com.haiderbyte.mula7azati"
         minSdk 24
         targetSdk 34
-        versionCode 9
-        versionName "21.0"
+        versionCode 10
+        versionName "22.0"
     }
 
     signingConfigs {
