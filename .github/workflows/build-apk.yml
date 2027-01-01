@@ -86,6 +86,9 @@ jobs:
       - name: Patch UI (micro-interactions + round dark mode button)
         run: python3 tools/patch_v24.py
 
+      - name: Patch UI (motion pack: number roll, copy check, progress bar, drag reorder, FLIP, reveal, spring)
+        run: python3 tools/patch_v25.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
