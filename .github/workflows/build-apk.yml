@@ -92,6 +92,9 @@ jobs:
       - name: Patch UI (neutral press colours, remove progress bar, single-tap delete)
         run: python3 tools/patch_v26.py
 
+      - name: Patch UI (remove white/grey bar: skeleton, glow, press flashes)
+        run: python3 tools/patch_v27.py
+
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
